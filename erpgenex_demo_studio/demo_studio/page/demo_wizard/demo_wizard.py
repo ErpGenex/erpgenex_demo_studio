@@ -13,6 +13,13 @@ from erpgenex_demo_studio.demo_studio.setup.demo_templates import ensure_annual_
 from erpgenex_demo_studio.demo_studio.utils.party_labels import classify_party_context, resolve_customer_party_label
 
 
+
+
+def _require_demo_admin():
+	"""Restrict demo wizard APIs to administrators / system managers."""
+	if frappe.session.user != "Administrator" and "System Manager" not in frappe.get_roles():
+		frappe.throw(_("Only System Managers can use the Demo Studio wizard."), frappe.PermissionError)
+
 def _parse_json(value, default=None):
 	if default is None:
 		default = {}
@@ -311,6 +318,7 @@ def get_context(context):
 
 @frappe.whitelist()
 def get_rendered_page_html():
+	_require_demo_admin()
 	"""Return the rendered wizard HTML for Desk mounting."""
 	templates_dir = Path(frappe.get_app_path("erpgenex_demo_studio", "demo_studio", "templates"))
 	env = Environment(
@@ -323,12 +331,14 @@ def get_rendered_page_html():
 
 @frappe.whitelist()
 def get_wizard_payload(lang: str = "ar"):
+	_require_demo_admin()
 	"""Return the wizard payload as JSON for client-side initialization."""
 	return _build_wizard_payload(lang or "ar")
 
 
 @frappe.whitelist()
 def get_template_details(template_name, lang: str = "ar"):
+	_require_demo_admin()
 	"""Return an enriched template snapshot for the selected template."""
 	template = frappe.get_doc("Demo Template", template_name)
 	return _build_template_card(template, lang or "ar")
@@ -336,6 +346,7 @@ def get_template_details(template_name, lang: str = "ar"):
 
 @frappe.whitelist()
 def quick_register_demo(template: str | None = None, language: str = "ar"):
+	_require_demo_admin()
 	"""One-shot demo registration: recommended or chosen template + auto unique names."""
 	site_ctx = _site_activity_context()
 	templates = _load_template_cards(language or "ar")
@@ -380,6 +391,7 @@ def suggest_company_name(template_title: str) -> str:
 
 @frappe.whitelist()
 def start_demo_generation(demo_data):
+	_require_demo_admin()
 	"""Create a demo environment and enqueue the generator."""
 	try:
 		if isinstance(demo_data, str):
@@ -455,6 +467,7 @@ def start_demo_generation(demo_data):
 
 @frappe.whitelist()
 def get_demo_progress(demo_name):
+	_require_demo_admin()
 	"""Get the current progress for a demo environment."""
 	try:
 		demo = frappe.get_doc("Demo Environment", demo_name)

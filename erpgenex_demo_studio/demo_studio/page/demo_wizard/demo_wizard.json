@@ -12,5 +12,10 @@
  "standard": "Yes",
  "style": "",
  "system_page": 0,
- "title": "Demo Deployment Wizard"
+ "title": "Demo Deployment Wizard",
+ "roles": [
+  {
+   "role": "System Manager"
+  }
+ ]
 }

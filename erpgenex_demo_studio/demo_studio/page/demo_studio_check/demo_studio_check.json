@@ -12,5 +12,10 @@
  "standard": "Yes",
  "style": "",
  "system_page": 0,
- "title": "Demo Studio Installation Check"
+ "title": "Demo Studio Installation Check",
+ "roles": [
+  {
+   "role": "System Manager"
+  }
+ ]
 }
