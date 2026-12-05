@@ -7,7 +7,7 @@
  "doctype": "Workspace",
  "for_user": "",
  "hide_custom": 0,
- "icon": "layers",
+ "icon": "getting-started",
  "idx": 0,
  "is_hidden": 0,
  "label": "Demo Studio",
@@ -77,7 +77,7 @@
    "type": "Link"
   }
  ],
- "modified": "2026-12-04 23:21:13.316296",
+ "modified": "2026-12-05 20:33:32.666486",
  "modified_by": "Administrator",
  "module": "Demo Studio",
  "name": "Demo Studio",
@@ -88,7 +88,7 @@
  "quick_lists": [],
  "restrict_to_domain": "",
  "roles": [],
- "sequence_id": 12.01,
+ "sequence_id": 13.01,
  "shortcuts": [
   {
    "color": "Green",
