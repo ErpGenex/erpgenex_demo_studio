@@ -14,8 +14,9 @@
  "links": [
   {
    "hidden": 0,
+   "icon": "es-line-zap",
    "is_query_report": 0,
-   "label": "Core Setup",
+   "label": "\u2699\ufe0f Core Setup",
    "link_count": 0,
    "link_type": "DocType",
    "onboard": 0,
@@ -23,6 +24,7 @@
   },
   {
    "hidden": 0,
+   "icon": "es-line-table-view",
    "is_query_report": 0,
    "label": "Demo Environments",
    "link_count": 0,
@@ -33,6 +35,7 @@
   },
   {
    "hidden": 0,
+   "icon": "es-line-table-view",
    "is_query_report": 0,
    "label": "Demo Templates",
    "link_count": 0,
@@ -43,8 +46,9 @@
   },
   {
    "hidden": 0,
+   "icon": "es-line-zap",
    "is_query_report": 0,
-   "label": "Operations",
+   "label": "\u2699\ufe0f Operations",
    "link_count": 0,
    "link_type": "DocType",
    "onboard": 0,
@@ -52,6 +56,7 @@
   },
   {
    "hidden": 0,
+   "icon": "es-line-table-view",
    "is_query_report": 0,
    "label": "Demo Providers",
    "link_count": 0,
@@ -62,6 +67,7 @@
   },
   {
    "hidden": 0,
+   "icon": "es-line-table-view",
    "is_query_report": 0,
    "label": "Generation Jobs",
    "link_count": 0,
@@ -71,18 +77,18 @@
    "type": "Link"
   }
  ],
- "modified": "2026-07-25 14:31:06.073165",
+ "modified": "2026-12-04 23:21:13.316296",
  "modified_by": "Administrator",
  "module": "Demo Studio",
  "name": "Demo Studio",
  "number_cards": [],
  "owner": "Administrator",
- "parent_page": "Platform",
+ "parent_page": "Platform & Administration",
  "public": 1,
  "quick_lists": [],
  "restrict_to_domain": "",
  "roles": [],
- "sequence_id": 71.0,
+ "sequence_id": 12.01,
  "shortcuts": [
   {
    "color": "Green",
@@ -94,15 +100,19 @@
    "type": "Page"
   },
   {
-   "doc_view": "",
+   "color": "Blue",
+   "doc_view": "List",
    "format": "{}",
+   "icon": "es-line-table-view",
    "label": "Create Demo Environment",
    "link_to": "Demo Environment",
    "type": "DocType"
   },
   {
-   "doc_view": "",
+   "color": "Purple",
+   "doc_view": "List",
    "format": "{}",
+   "icon": "es-line-table-view",
    "label": "Create Template",
    "link_to": "Demo Template",
    "type": "DocType"
