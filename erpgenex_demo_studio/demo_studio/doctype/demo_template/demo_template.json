@@ -54,7 +54,8 @@
    "fieldtype": "Select",
    "label": "Status",
    "options": "Active\nInactive\nDeprecated",
-   "reqd": 1
+   "reqd": 1,
+   "in_list_view": 1
   },
   {
    "fieldname": "industry",
