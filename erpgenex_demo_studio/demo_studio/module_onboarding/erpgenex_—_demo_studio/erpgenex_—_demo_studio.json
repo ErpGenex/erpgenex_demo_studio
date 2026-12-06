@@ -13,7 +13,7 @@
  "documentation_url": "https://frappe.io/framework",
  "idx": 0,
  "is_complete": 0,
- "modified": "2026-12-04 23:21:07.473696",
+ "modified": "2026-12-06 15:30:13.763081",
  "modified_by": "Administrator",
  "module": "Demo Studio",
  "name": "ERPGENEX \u2014 Demo Studio",
@@ -27,6 +27,9 @@
   },
   {
    "step": "ERPGENEX-WS-demo_studio-03-demo_template"
+  },
+  {
+   "step": "ERPGENEX-WS-demo_studio-04-demo_provider"
   },
   {
    "step": "ERPGENEX-WS-demo_studio-home"
