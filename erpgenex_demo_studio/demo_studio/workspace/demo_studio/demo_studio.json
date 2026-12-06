@@ -83,12 +83,12 @@
  "name": "Demo Studio",
  "number_cards": [],
  "owner": "Administrator",
- "parent_page": "Platform & Administration",
+ "parent_page": "Admin",
  "public": 1,
  "quick_lists": [],
  "restrict_to_domain": "",
  "roles": [],
- "sequence_id": 13.01,
+ "sequence_id": 69.0,
  "shortcuts": [
   {
    "color": "Green",
