@@ -20,6 +20,7 @@
   "generator_version",
   "section_break_2",
   "company",
+  "activity",
   "branch",
   "branches",
   "departments",
@@ -126,6 +127,15 @@
    "in_list_view": 1,
    "hidden": 1,
    "in_standard_filter": 0
+  },
+  {
+   "fieldname": "activity",
+   "fieldtype": "Link",
+   "options": "Activity",
+   "label": "Activity",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "description": "Owning business activity (org scope)."
   },
   {
    "fieldname": "branches",
