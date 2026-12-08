@@ -8,6 +8,7 @@ Action,إجراء
 Action Type,نوع إجراء
 Actions,إجراءات
 Active,نشط
+Activity,النشاط
 ActivitySeed,النشاط بذرة
 Administrator,المسؤول
 Agriculture,الزراعة
@@ -25,7 +26,7 @@ Assigned To,مُسند إلى
 Assigned To Me,المُسند إليّ
 Attachments,المرفقات
 Audit,التدقيق
-Audit Log,سجل تدقيق
+Audit Log,سجل التدقيق
 Balance Sheet,الميزانية العمومية
 Bank Unmatched Statement Lines,بنود كشف بنك غير مطابقة
 Billing & collections,الفوترة والتحصيل
@@ -33,6 +34,7 @@ Bookings & registration,الحجوزات والتسجيل
 BOQ,جدول الكميات
 Branch,الفرع
 Branch Config,إعداد الفرع
+Branch {0} does not belong to company {1}.,الفرع {0} يفعل لا ينتمي إلى الشركة {1}.
 Branches,فروع
 Budget & cost control,الميزانية وضبط التكلفة
 Business Rules,قواعد العمل
@@ -78,6 +80,7 @@ Cost Center,مركز التكلفة
 Country,الدولة
 Create,إنشاء
 Create or review your first **Demo Environment** record from this workspace.,أنشئ أو راجع أول سجل **تجريبي البيئة** من مساحة العمل هذه.
+Create or review your first **Demo Provider** record from this workspace.,أنشئ أو راجع أول سجل **تجريبي المزود** من مساحة العمل هذه.
 Create or review your first **Demo Template** record from this workspace.,أنشئ أو راجع أول سجل **تجريبي قالب** من مساحة العمل هذه.
 Created By,تاريخ الإنشاء بواسطة
 Created Time,تاريخ الإنشاء الوقت
@@ -87,7 +90,7 @@ Critical,حرج
 CRM,إدارة العملاء
 Cross-module operations,عمليات متكاملة
 Currency,العملة
-Current Step,Current Step
+Current Step,حالي خطوة
 Custom Documents,المستندات المخصصة
 Customer,العميل
 Customer Config,إعداد العميل
@@ -102,19 +105,20 @@ Demo Deployment Wizard,تجريبي النشر معالج
 Demo Environment,تجريبي البيئة
 Demo Environment Register,سجل تجريبي البيئة
 Demo Generation Job,Demo Generation Job
-Demo Generation Job Register,Demo Generation Job Register
+Demo Generation Job Register,تجريبي Generation وظيفة تسجيل
 Demo ID,تجريبي المعرّف
 Demo Name,اسم تجريبي
 Demo name already exists,تجريبي الاسم موجود بالفعل
 Demo Provider,تجريبي المزود
 Demo Provider Register,سجل تجريبي المزود
+Demo Quick Seed,تجريبي Quick بذرة
 Demo Studio,استوديو العرض
-Demo Studio Activity Register,Demo Studio Activity Register
-Demo Studio Compliance Snapshot,Demo Studio Compliance Snapshot
-Demo Studio Document Summary,Demo Studio Document Summary
+Demo Studio Activity Register,سجل تجريبي Studio النشاط
+Demo Studio Compliance Snapshot,تجريبي Studio امتثال لقطة
+Demo Studio Document Summary,ملخص تجريبي Studio مستند
 Demo Studio Installation Check,Demo Studio Installation Check
-Demo Studio Manager,Demo Studio Manager
-Demo Studio Status Overview,Demo Studio Status Overview
+Demo Studio Manager,تجريبي Studio مدير
+Demo Studio Status Overview,تجريبي Studio الحالة نظرة عامة
 Demo Template,تجريبي قالب
 Demo Template Register,سجل تجريبي قالب
 Demo Wizard Error,تجريبي معالج خطأ
@@ -130,12 +134,12 @@ Development Budget,ميزانية التطوير
 Development Project,مشروع تطوير
 Development Project Register,سجل مشاريع التطوير
 Development project register,سجل مشاريع التطوير
-DocType,Doc Type
+DocType,Doc النوع
 Document,مستند
 Documents & Integration,المستندات والتكامل
 DRAFT,مسودة
 Draft,مسودة
-Duration (seconds),Duration (seconds)
+Duration (seconds),مدة (الثواني)
 E-Invoice,الفاتورة الإلكترونية
 Edit,تعديل
 Education,التعليم
@@ -187,6 +191,7 @@ Generator Name,Generator Name
 Generator Type,Generator Type
 Generator Version,Generator Version
 Get started with Demo Environment,ابدأ بـ تجريبي البيئة
+Get started with Demo Provider,ابدأ بـ تجريبي المزود
 Get started with Demo Template,ابدأ بـ تجريبي قالب
 GL Account,حساب GL
 Global Defaults,الإعدادات العامة
@@ -202,7 +207,7 @@ Help,مساعدة
 Home,الرئيسية
 HR,الموارد البشرية
 IFRS 16 Liability,التزام الإيجار IFRS 16
-Implementation details required for this provider type,Implementation details required for this provider type
+Implementation details required for this provider type,Implementation التفاصيل مطلوب لـ هذا مزود نوع
 Import,استيراد
 In Progress,قيد التنفيذ
 Inactive,غير نشط
@@ -212,6 +217,7 @@ Industry Provider,صناعة المزود
 Industry Register,سجل صناعة
 Industry Solutions,حلول القطاعات
 Insights,رؤى وتحليلات
+Invalid {0}: {1},{0}: {1} غير صالح
 Inventory,مخزون
 Inventory & development context,المخزون وسياق التطوير
 Inventory KPI Dashboard,لوحة مؤشرات المخزون
@@ -253,7 +259,7 @@ Logs,سجلات
 Maintenance,صيانة
 Maintenance — service requests,الصيانة — طلبات الخدمة
 Management Agreement,اتفاقية إدارة
-Manager role for ERPGenex Demo Studio - can create and manage demo environments,Manager role for ERPGenex Demo Studio - can create and manage demo environments
+Manager role for ERPGenex Demo Studio - can create and manage demo environments,مدير دور لـ ERPGenex تجريبي Studio يمكن إنشاء و إدارة تجريبي البيئات
 Manufacturing,التصنيع
 Menu,القائمة
 Metadata,بيانات وصفية
@@ -263,6 +269,8 @@ Mortgage Finance,التمويل العقاري
 My work,عملي
 Name,الاسم
 New,جديد
+No demo template could be selected.,لا تجريبي قالب يمكن يكون محدد.
+No demo templates are available. Sync templates first.,لا تجريبي قوالب هم متاح. مزامنة قوالب أول.
 None,لا شيء
 Notifications,الإشعارات
 Number Card,بطاقة رقمية
@@ -273,6 +281,8 @@ Omnexa Purchase Settings,إعدادات مشتريات Omnexa
 Omnexa Sales Settings,إعدادات مبيعات Omnexa
 Omnexa Settings,إعدادات Omnexa
 Omnexa Stock Settings,إعدادات مخزون Omnexa
+Only System Managers can manage demo data.,فقط النظام مديرون يمكن إدارة تجريبي بيانات.
+Only System Managers can use the Demo Studio wizard.,فقط النظام مديرون يمكن استخدام تجريبي Studio معالج.
 Open,مفتوح
 Open report Compliance Exceptions Dashboard,فتح تقرير لوحة استثناءات الامتثال
 Open 🚀 Demo Deployment Wizard,فتح 🚀 تجريبي النشر معالج
@@ -282,6 +292,7 @@ Other,أخرى
 Overdue,متأخر
 Owner reporting & trust accounting,تقارير الملاك والحسابات الائتمانية
 Owner Statement,كشف حساب المالك
+Owning business activity (org scope).,Owning أعمال نشاط (منظمة نطاق).
 Page,صفحة
 Patient,المريض
 Payment Entry,سند قبض/صرف
@@ -293,7 +304,7 @@ Performed At,Performed At
 Performed By,Performed By
 Permit Milestone,معلم التصريح
 Platform & Administration,المنصة والإدارة
-Please choose a demo template first.,Please choose a demo template first.
+Please choose a demo template first.,يرجى choose تجريبي قالب أول.
 PMC Lease Liability Schedule,جدول التزام الإيجار IFRS 16
 PMC Leasing Mandate,تفويض تأجير
 PMC Management Agreement,اتفاقية إدارة
@@ -311,7 +322,7 @@ Portfolio & asset registry,المحفظة وسجل الأصول
 Priority,الأولوية
 Profile,الملف الشخصي
 Profit and Loss,الأرباح والخسائر
-Progress,Progress
+Progress,التقدم
 Project EV,القيمة المكتسبة للمشروع
 Projects & Services,المشاريع والخدمات
 Projects PM,إدارة المشاريع
@@ -320,7 +331,7 @@ Property Management,إدارة العقارات
 Property Sales Booking Register,سجل حجوزات البيع
 Property Sales Lead,عميل مبيعات عقارية
 Provider,المزود
-Provider DocType,Provider Doc Type
+Provider DocType,نوع المزود Doc
 Provider Industry,المزود صناعة
 Provider must be active,المزود يجب يكون نشط
 Provider Name,اسم المزود
@@ -400,13 +411,13 @@ Submit,إرسال
 Supplier,المورد
 Supplier Config,إعداد المورد
 Suppliers,موردون
-Supported DocTypes,Supported Doc Types
+Supported DocTypes,مدعوم Doc الأنواع
 Supported Industries,Supported Industries
 System Manager,مدير النظام
 Task List,قائمة المهام
 Template,قالب
 Template Data Generator,Template Data Generator
-Template Manifest,Template Manifest
+Template Manifest,قالب ملف تعريف
 Template must be active,قالب يجب يكون نشط
 Template Name,اسم القالب
 Template name already exists,قالب الاسم موجود بالفعل
@@ -435,6 +446,7 @@ Unit inventory & sales readiness,مخزون الوحدات وجاهزية الب
 Unit inventory overview,نظرة عامة على مخزون الوحدات
 Unit Reservation,حجز وحدة
 Unit Reservation Register,سجل حجز الوحدات
+Unknown demo template.,غير معروف تجريبي قالب.
 Update,تحديث
 Validate,تحقق
 Validation,التحقق
