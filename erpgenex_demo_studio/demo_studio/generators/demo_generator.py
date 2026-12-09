@@ -98,20 +98,20 @@ class DemoGenerator:
 			summary["category"] = existing[0][0]
 			return summary
 
-		if not self._is_doctype_available("GL Account"):
+		if not self._is_doctype_available("Chart of Account"):
 			summary["ok"] = False
 			summary["reason"] = "missing_gl_account_doctype"
 			return summary
 
-		gl_meta = frappe.get_meta("GL Account")
+		gl_meta = frappe.get_meta("Chart of Account")
 		abbr = (frappe.db.get_value("Company", company, "abbr") or company[:4]).upper()
 
 		def _leaf_gl(label: str, account_type: str | None = None, account_class: str | None = None) -> str:
 			account_name = f"{abbr} - {label}"
-			found = frappe.db.get_value("GL Account", {"company": company, "account_name": account_name}, "name")
+			found = frappe.db.get_value("Chart of Account", {"company": company, "account_name": account_name}, "name")
 			if found:
 				return found
-			acc = frappe.new_doc("GL Account")
+			acc = frappe.new_doc("Chart of Account")
 			acc.company = company
 			acc.account_name = account_name
 			acc.is_group = 0
@@ -683,7 +683,7 @@ class DemoGenerator:
 		).strip() or "General"
 		summary = {"activity": activity, "coa_generated": False, "company_defaults": None}
 
-		if self._is_doctype_available("GL Account"):
+		if self._is_doctype_available("Chart of Account"):
 			try:
 				from omnexa_accounting.utils.production_readiness import generate_professional_chart_of_accounts
 
@@ -763,8 +763,8 @@ class DemoGenerator:
 			"items": self.demo_environment.items > 0,
 			"transactions": self.demo_environment.transactions >= 0,
 			"chart_of_accounts": (
-				frappe.db.count("GL Account", {"company": self.demo_environment.company}) > 0
-				if self._is_doctype_available("GL Account") and self.demo_environment.company
+				frappe.db.count("Chart of Account", {"company": self.demo_environment.company}) > 0
+				if self._is_doctype_available("Chart of Account") and self.demo_environment.company
 				else False
 			),
 		}
@@ -1398,7 +1398,7 @@ class DemoGenerator:
 
 	def _get_ledger_accounts(self, limit=2):
 		"""Return postable ledger accounts for the demo company when available."""
-		for doctype in ("GL Account", "Account"):
+		for doctype in ("Chart of Account", "Account"):
 			if not self._is_doctype_available(doctype):
 				continue
 
