@@ -1,5 +1,6 @@
 import frappe
 
+@frappe.whitelist()
 def check_demo_studio_installation():
 	"""Check Demo Studio installation status"""
 	
