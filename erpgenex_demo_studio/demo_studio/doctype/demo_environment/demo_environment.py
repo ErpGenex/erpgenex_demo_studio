@@ -83,6 +83,7 @@ def generate_demo(demo_name, template, industry, company_name, language=None):
 @frappe.whitelist()
 def reset_demo(demo_name):
 	"""Reset a demo environment to initial state"""
+	frappe.has_permission("Demo Environment", "write", throw=True)
 	demo = frappe.get_doc("Demo Environment", demo_name)
 	if not demo.is_demo:
 		frappe.throw(_("Can only reset demo environments"))
@@ -98,6 +99,7 @@ def reset_demo(demo_name):
 @frappe.whitelist()
 def delete_demo(demo_name):
 	"""Delete a demo environment and all its data"""
+	frappe.has_permission("Demo Environment", "write", throw=True)
 	demo = frappe.get_doc("Demo Environment", demo_name)
 	if not demo.is_demo:
 		frappe.throw(_("Can only delete demo environments"))

@@ -52,6 +52,7 @@ def get_demo_templates(filters=None):
 @frappe.whitelist()
 def validate_demo_environment(demo_name):
 	"""Validate a demo environment"""
+	frappe.has_permission("Demo Environment", "read", throw=True)
 	demo = frappe.get_doc("Demo Environment", demo_name)
 	
 	validation_results = {
@@ -82,6 +83,7 @@ def validate_demo_environment(demo_name):
 @frappe.whitelist()
 def export_demo_environment(demo_name):
 	"""Export a demo environment configuration"""
+	frappe.has_permission("Demo Environment", "read", throw=True)
 	demo = frappe.get_doc("Demo Environment", demo_name)
 	
 	export_data = {

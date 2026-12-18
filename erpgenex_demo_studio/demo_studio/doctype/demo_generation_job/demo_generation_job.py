@@ -84,6 +84,7 @@ class DemoGenerationJob(Document):
 @frappe.whitelist()
 def cancel_job(job_name):
 	"""Cancel a running job"""
+	frappe.has_permission("Demo Generation Job", "write", throw=True)
 	job = frappe.get_doc("Demo Generation Job", job_name)
 	if not job.is_cancellable:
 		frappe.throw(_("This job cannot be cancelled"))
@@ -97,6 +98,7 @@ def cancel_job(job_name):
 @frappe.whitelist()
 def get_job_status(job_name):
 	"""Get current status of a job"""
+	frappe.has_permission("Demo Generation Job", "read", throw=True)
 	job = frappe.get_doc("Demo Generation Job", job_name)
 	return {
 		"status": job.status,

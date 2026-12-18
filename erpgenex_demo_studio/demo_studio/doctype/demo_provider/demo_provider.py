@@ -48,6 +48,7 @@ def discover_providers():
 @frappe.whitelist()
 def get_provider_capabilities(provider_name):
 	"""Get capabilities of a specific provider"""
+	frappe.has_permission("Demo Provider", "read", throw=True)
 	provider = frappe.get_doc("Demo Provider", provider_name)
 	if provider.capabilities:
 		return json.loads(provider.capabilities)
